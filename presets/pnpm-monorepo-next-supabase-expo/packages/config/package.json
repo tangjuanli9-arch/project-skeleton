@@ -1,0 +1,7 @@
+{
+  "name": "@{{PROJECT_SLUG}}/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Placeholder for shared lint/type/build config. Base configs live at repo root; extend here as the project grows."
+}

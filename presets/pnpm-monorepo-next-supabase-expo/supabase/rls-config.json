@@ -1,0 +1,7 @@
+{
+  "_comment": "RLS 静态校验配置（被 scripts/verify-supabase-rls.mjs 消费）。按项目实际表填写。空数组 = 校验器只跑通用的 RLS-enabled 检查。",
+  "requiredRlsTables": [],
+  "ownerPrivateTables": [],
+  "appendOnlyTables": [],
+  "denyByDefaultTables": []
+}

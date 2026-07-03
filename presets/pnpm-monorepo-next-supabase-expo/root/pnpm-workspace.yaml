@@ -1,0 +1,6 @@
+packages:
+  - "apps/web"
+  - "packages/*"
+# apps/mobile 暂为占位；真正开始 Expo 时新建 apps/mobile/package.json 并把上一行改为 "apps/*"。
+allowBuilds:
+  esbuild: true

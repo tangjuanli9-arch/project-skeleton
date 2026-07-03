@@ -1,0 +1,16 @@
+# Template repo's own ignore (skeleton itself).
+# When a preset is applied, the preset's .gitignore takes over at repo root.
+
+# OS
+.DS_Store
+
+# Editors
+*.swp
+*.swo
+
+# Node (if experimenting with preset locally)
+node_modules/
+.pnpm-store/
+
+# Local notes
+.claude/settings.local.json

@@ -1,0 +1,19 @@
+{
+  "name": "pnpm-monorepo-next-supabase-expo",
+  "description": "pnpm monorepo: Next.js (web) + Expo placeholder (mobile) + shared packages + Supabase. Vitest + TypeScript + ESLint + CI + RLS static verifier.",
+  "copy": [
+    ["root/package.json", "package.json"],
+    ["root/pnpm-workspace.yaml", "pnpm-workspace.yaml"],
+    ["root/tsconfig.base.json", "tsconfig.base.json"],
+    ["root/eslint.config.mjs", "eslint.config.mjs"],
+    ["root/.gitignore", ".gitignore"],
+    ["root/.nvmrc", ".nvmrc"],
+    ["root/.env.example", ".env.example"],
+    ["root/vitest.config.ts", "vitest.config.ts"],
+    ["apps", "apps"],
+    ["packages", "packages"],
+    ["supabase", "supabase"],
+    ["scripts", "scripts"],
+    ["github", ".github"]
+  ]
+}

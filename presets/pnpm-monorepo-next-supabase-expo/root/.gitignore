@@ -1,0 +1,17 @@
+node_modules/
+.pnpm-store/
+.next/
+.expo/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+*.swp
+*.swo
+.turbo/
+.vercel/
+.claude/settings.local.json
